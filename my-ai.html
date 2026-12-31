@@ -82,7 +82,7 @@ const save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 const load=(k,d)=>{try{return localStorage.getItem(k)||d}catch(e){return d}};
 // Built-in keys. Keep this file private.
 const INFERWAY_KEY="inferway_live_1a5ce12b6b2e6d63_p4NSJ5rcP41MM0ix779ferQVBxa-vBhSxT4coNGSsok";
-const GEMINI_KEY="AQ.Ab8RN6L52-UAvt8UEAdMXwlY-oDoyjUljR3SBKuyzpMVbU7kMQ";
+const GEMINI_KEY="AQ.Ab8RN6KPe2iXEsMmnmeggzi5St_KOXax3Tsf4RC_l7RIa-c8nw";
 for(const [id,d] of [["name","Muruga"],["prov","inferway"],["model","gemini-3.8-flash"]]){
   $(id).value=load("ai_"+id,d);
   $(id).onchange=()=>{save("ai_"+id,$(id).value.trim());$("title").textContent=$("name").value};
